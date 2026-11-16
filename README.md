@@ -14,13 +14,13 @@
 
 ---
 
-## ⚡ SYSTEM PROFILE
+## SYSTEM PROFILE
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 👤 Identity
+### Identity
 **Raihan Athallah**<br> 
 S1 Teknik Komputer<br>
 **Telkom University** · Bandung, Indonesia
@@ -30,7 +30,7 @@ S1 Teknik Komputer<br>
 </td>
 <td width="50%" valign="top">
 
-### 🎯 Current Focus
+### Current Focus
 - 🤖 Artificial Intelligence
 - 🧠 Local LLM & AI Agents
 - 🎨 Generative AI
@@ -42,7 +42,7 @@ S1 Teknik Komputer<br>
 </tr>
 </table>
 
-### 🧬 PROFILE
+### PROFILE
 
 Computer Engineering student with a strong interest in **Artificial Intelligence, Machine Learning, and emerging computing technologies**.
 
@@ -66,7 +66,7 @@ Rather than only using AI as a tool, I am interested in understanding the **tech
 
 ---
 
-## 🧠 AI / LOCAL COMPUTING
+## AI / LOCAL COMPUTING
 
 I enjoy experimenting with AI beyond simply calling an API — from **generative image workflows** to **local LLM inference and agent systems**.
 
@@ -85,7 +85,7 @@ I enjoy experimenting with AI beyond simply calling an API — from **generative
 
 ---
 
-## 🛠️ TECH STACK
+## TECH STACK
 
 **Languages**
 
@@ -127,7 +127,7 @@ I enjoy experimenting with AI beyond simply calling an API — from **generative
 
 ---
 
-## 🚀 FEATURED PROJECTS
+## FEATURED PROJECTS
 
 <table>
 <tr>
@@ -227,7 +227,7 @@ Cloud-computing study project using a **3-tier virtual machine architecture**.
 
 ---
 
-## 📚 LEARNING JOURNEY
+## LEARNING JOURNEY
 
 ~~~
 Computer Engineering
@@ -246,7 +246,7 @@ Computer Engineering
 
 ---
 
-## 🛰️ ACTIVE MODULES
+## ACTIVE MODULES
 
 > **Learn → Experiment → Build → Break → Debug → Understand → Repeat**
 
@@ -278,7 +278,7 @@ Computer Engineering
 
 ---
 
-## 🛰️ DEVELOPMENT PHILOSOPHY
+## DEVELOPMENT PHILOSOPHY
 
 <div align="center">
 
@@ -290,7 +290,7 @@ I like projects that sit close to the boundary between **software and the machin
 
 ---
 
-## 🧩 A LITTLE ABOUT ME
+## A LITTLE ABOUT ME
 
 ~~~
 🎓 Computer Engineering student
