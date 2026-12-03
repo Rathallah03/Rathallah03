@@ -227,42 +227,6 @@ Cloud-computing study project using a **3-tier virtual machine architecture**.
 
 ---
 
-## LEARNING JOURNEY
-
-~~~
-Computer Engineering
-        │
-        ├── Computer Systems
-        ├── Networking
-        ├── Embedded / IoT
-        │
-        └── Artificial Intelligence
-              ├── Linear Algebra
-              ├── Probability & Statistics
-              ├── Machine Learning
-              ├── Generative AI
-              └── Local LLM / AI Agents
-~~~
-
----
-
-## ACTIVE MODULES
-
-> **Learn → Experiment → Build → Break → Debug → Understand → Repeat**
-
-<div align="center">
-
-| MODULE | STATUS |
-| :--- | :--- |
-| 🧠 **AI / ML** | 🟢 Experimenting |
-| 🤖 **Local AI** | 🟢 Building |
-| ⚙️ **Computer Systems** | 🔵 Learning |
-| 🌐 **Networking** | 🔵 Exploring |
-| 🔌 **IoT / Hardware** | 🟣 Experimenting |
-
-</div>
-
----
 
 ## 📊 GITHUB ACTIVITY
 
