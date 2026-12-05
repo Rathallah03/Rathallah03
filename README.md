@@ -232,11 +232,15 @@ Cloud-computing study project using a **3-tier virtual machine architecture**.
 
 <div align="center">
 
+<img src="./github-metrics.svg" alt="GitHub Metrics dashboard" width="100%"/>
+
+<br/>
+
 <img src="https://streak-stats.demolab.com?user=Rathallah03&theme=transparent&hide_border=true&ring=7c4dff&fire=ff2bd6&currStreakLabel=00e5ff&sideLabels=c9d1d9&dates=8b949e" height="165" alt="GitHub contribution streak"/>
 
 <br/>
 
-<sub>Live contribution streak · GitHub profile activity remains the primary source for the full contribution graph.</sub>
+<sub>Automatically updated GitHub statistics · Contribution activity · Language distribution · Repository overview</sub>
 
 </div>
 
