@@ -1,29 +1,28 @@
-name: GitHub Metrics
+name: GitHub Profile Summary Cards
 
 on:
   schedule:
-    - cron: "0 0 * * *"
+    - cron: "17 0 * * *"
   workflow_dispatch:
   push:
     branches:
       - main
 
 jobs:
-  github-metrics:
+  build:
     runs-on: ubuntu-latest
+    name: Generate GitHub profile summary cards
     permissions:
       contents: write
     steps:
-      - name: Generate GitHub profile metrics
-        uses: lowlighter/metrics@latest
+      - uses: actions/checkout@v4
+      - name: Generate summary cards
+        uses: vn7n24fzkq/github-profile-summary-cards@release
+        env:
+          GITHUB_TOKEN: ${{ secrets.SUMMARY_GITHUB_TOKEN }}
         with:
-          token: ${{ secrets.METRICS_TOKEN }}
-          user: Rathallah03
-          filename: github-metrics.svg
-          base: header, activity, community, repositories, metadata
-          config_timezone: Asia/Jakarta
-          plugin_isocalendar: yes
-          plugin_languages: yes
-          plugin_languages_sections: most-used
-          plugin_languages_details: percentage
-          plugin_languages_limit: 8
+          USERNAME: Rathallah03
+          BRANCH_NAME: main
+          TIME_ZONE: Asia/Jakarta
+          THEME: github_dark
+          AUTO_PUSH: true
