@@ -232,17 +232,25 @@ Cloud-computing study project using a **3-tier virtual machine architecture**.
 
 <div align="center">
 
-<img src="./github-metrics.svg" alt="GitHub Metrics dashboard" width="100%"/>
+<img src="./profile-summary-card-output/github_dark/0-profile-details.svg" alt="GitHub profile details" width="100%"/>
+
+<br/>
+
+<img src="./profile-summary-card-output/github_dark/1-repos-per-language.svg" alt="Repositories per language" width="49%"/>
+<img src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="Most commit language" width="49%"/>
+
+<br/>
+
+<img src="./profile-summary-card-output/github_dark/3-stats.svg" alt="GitHub statistics" width="49%"/>
+<img src="./profile-summary-card-output/github_dark/4-productive-time.svg" alt="Productive time" width="49%"/>
 
 <br/>
 
 <img src="https://streak-stats.demolab.com?user=Rathallah03&theme=transparent&hide_border=true&ring=7c4dff&fire=ff2bd6&currStreakLabel=00e5ff&sideLabels=c9d1d9&dates=8b949e" height="165" alt="GitHub contribution streak"/>
 
-<br/>
-
-<sub>Automatically updated GitHub statistics · Contribution activity · Language distribution · Repository overview</sub>
-
 </div>
+
+<sub>Summary cards generated automatically with GitHub Actions.</sub>
 
 ---
 
