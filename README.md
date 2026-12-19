@@ -32,7 +32,7 @@ S1 Teknik Komputer<br>
 
 ### Current Focus
 - 🤖 Artificial Intelligence
-- 🧠 Local LLM & AI Agents
+- 🧠 Local LLM & Agentic Ai
 - 🎨 Generative AI
 - ⚙️ Computer Systems
 - 🌐 Networking & IoT
